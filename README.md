@@ -13,7 +13,7 @@ Entry for the make.fun competition **The Funniest One-Line Thing Your Laptop Sai
 ## Run
 
 ```sh
-bun run main.ts   # or: node --experimental-strip-types main.ts
+node main.ts   # Node 22 runs TypeScript directly; alternative: bun run main.ts
 cat /output/entry.txt
 ```
 
